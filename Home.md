@@ -1,0 +1,1 @@
+This wiki explains how to use the [Sigmar Eskaliert site](https://sigmareskaliert.github.io/sigmareskaliert/). Mainly how to add and maintain the data displayed on it.
